@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 const Navbar = ({ setSidebar }) => {
   return (
@@ -11,7 +12,10 @@ const Navbar = ({ setSidebar }) => {
           onClick={() => setSidebar((prev) => !prev)}
           className="cursor-pointer"
         />
-        <img src="./logo.png" alt="" width={150} className="cursor-pointer" />
+
+        <Link to={"/"}>
+          <img src="./logo.png" alt="" width={150} className="cursor-pointer" />
+        </Link>
       </div>
       <div className="flex items-center gap-70 bg-white border border-gray-300 px-3 py-1 justify-between rounded-2xl">
         <input
